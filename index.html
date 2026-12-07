@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mycolecular Wholesale Mushrooms</title>
+<meta name="description" content="Mycolecular LLC supplies mushroom powders and extracts to businesses. Wholesale and dropship.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--
+  EDITING TIPS
+  - Anything highlighted yellow on the page has class="ph" (placeholder). Search for ph" to find them all.
+  - Product categories are the <li> rows inside <ul class="catalog">. Copy a row to add one, delete one to remove it.
+  - The inquiry form sends to Formspree once you replace YOUR_FORM_ID (see README.md).
+-->
+
+<header>
+  <nav class="nav wrap" aria-label="Main">
+    <a class="logo" href="#top">Mycolecular<span>.</span></a>
+    <a href="#products">Products</a>
+    <a class="btn" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <h1 class="mark">Mycolecular<span>.</span></h1>
+    <div class="hero-grid">
+      <div>
+        <p class="tag"><em>Wholesale</em> mushroom products</p>
+        <p class="sub">Fruiting body, mycelium, extracts, capsules and coffee from one supplier, shipped to you or your customers.</p>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+      <dl>
+        <dt>Company</dt><dd>Mycolecular LLC</dd>
+        <dt>Species</dt><dd>8 functional mushrooms</dd>
+        <dt>Ships</dt><dd>Bulk or retail-ready</dd>
+        <dt>Ships to</dt><dd>United States</dd>
+        <dt>Based in</dt><dd>Atlanta, Georgia</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <div class="head">
+      <h2>Products</h2>
+      <p>Full catalog and pricing on request.</p>
+    </div>
+    <ul class="catalog">
+      <li>
+        <h3>Fruiting body powder</h3>
+        <p>Whole dried mushroom, milled fine. For blends, capsules and food.</p>
+      </li>
+      <li>
+        <h3>Mycelium powder</h3>
+        <p>Mycelium grown on substrate, dried and powdered.</p>
+      </li>
+      <li>
+        <h3>Extracts</h3>
+        <p>Hot water, alcohol and dual extracts in powder form.</p>
+      </li>
+      <li>
+        <h3>Tinctures</h3>
+        <p>Liquid extracts in dropper bottles.</p>
+      </li>
+      <li>
+        <h3>Capsules and blends</h3>
+        <p>Single species and multi mushroom formulas.</p>
+      </li>
+      <li>
+        <h3>Mushroom Coffees</h3>
+        <p>Coffee blended with functional mushrooms.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="species">
+  <div class="wrap">
+    <h2>Species</h2>
+    <div>
+      <ul class="sp-list">
+        <li class="star">Lion's Mane</li>
+        <li>Reishi</li>
+        <li>Chaga</li>
+        <li>Cordyceps</li>
+        <li>Turkey Tail</li>
+        <li>Shiitake</li>
+        <li>Maitake</li>
+        <li>Tremella</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="inquiry" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Wholesale inquiry</h2>
+      <p>Tell us what you need and we'll send the current catalog and pricing.</p>
+      <dl class="contact">
+        <dt>Email</dt><dd><a href="mailto:sales@mycolecular.com" class="ph">sales@mycolecular.com</a></dd>
+        <dt>Phone</dt><dd><a href="tel:+14704840415">470-484-0415</a></dd>
+        <dt>Location</dt><dd>Atlanta, Georgia, USA</dd>
+        <dt>Hours</dt><dd>Phone: Mon to Fri, 9 am to 5 pm ET<br>Email: any time</dd>
+      </dl>
+    </div>
+
+    <!-- Replace YOUR_FORM_ID with the ID Formspree gives you (see README.md) -->
+    <form id="inquiry" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <div><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name"></div>
+      <div><label for="f-company">Company</label><input id="f-company" name="company" required autocomplete="organization"></div>
+      <div><label for="f-email">Email</label><input id="f-email" type="email" name="email" required autocomplete="email"></div>
+      <div><label for="f-phone">Phone (optional)</label><input id="f-phone" type="tel" name="phone" autocomplete="tel"></div>
+      <div><label for="f-site">Website (optional)</label><input id="f-site" type="url" name="website" placeholder="https://"></div>
+      <div>
+        <label for="f-type">Business type (optional)</label>
+        <select id="f-type" name="business_type">
+          <option value="">Choose one</option>
+          <option>Online store</option>
+          <option>Retail shop</option>
+          <option>Supplement brand</option>
+          <option>Cafe or food and beverage</option>
+          <option>Distributor</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <fieldset class="full">
+        <legend>Interested in</legend>
+        <div class="checks">
+          <label><input type="checkbox" name="interest" value="Fruiting body powder">Fruiting body powder</label>
+          <label><input type="checkbox" name="interest" value="Mycelium powder">Mycelium powder</label>
+          <label><input type="checkbox" name="interest" value="Extracts">Extracts</label>
+          <label><input type="checkbox" name="interest" value="Tinctures">Tinctures</label>
+          <label><input type="checkbox" name="interest" value="Capsules and blends">Capsules and blends</label>
+          <label><input type="checkbox" name="interest" value="Mushroom Coffees">Mushroom Coffees</label>
+        </div>
+      </fieldset>
+      <div class="full"><label for="f-msg">Message</label><textarea id="f-msg" name="message"></textarea></div>
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="full"><button class="btn" type="submit">Send</button></div>
+      <p class="form-msg" id="form-msg" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; <span id="yr">2026</span> Mycolecular LLC</p>
+    <p>These statements have not been evaluated by the Food and Drug Administration. Products are not intended to diagnose, treat, cure or prevent any disease.</p>
+  </div>
+</footer>
+
+<script>
+{
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const form = document.getElementById('inquiry');
+  const msg = document.getElementById('form-msg');
+  form.addEventListener('submit', e => {
+    if (form.action.includes('YOUR_FORM_ID')) {
+      e.preventDefault();
+      msg.hidden = false;
+      msg.textContent = 'Preview only: this form is not connected yet. Add your Formspree form ID to make it send.';
+    }
+  });
+}
+</script>
+</body>
+</html>
