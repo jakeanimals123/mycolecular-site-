@@ -1,4 +1,4 @@
-# BrainFud LLC website
+# Mycolecular LLC website
 
 Plain HTML and CSS, no build step. Works on GitHub Pages as is.
 
@@ -21,5 +21,5 @@ Plain HTML and CSS, no build step. Works on GitHub Pages as is.
 3. The site appears at `https://<username>.github.io/<repo>/` after a minute or two.
 4. Custom domain (optional): enter it under Settings > Pages > Custom domain, then add the DNS records GitHub shows you at your domain registrar.
 
-## Planned domain: mycolecular.com
-Once the domain is bought, add a file named `CNAME` to the repo root containing just `mycolecular.com`, set the same domain under Settings > Pages > Custom domain, and point the DNS at GitHub Pages (four A records for the apex and a CNAME for `www` to `<username>.github.io`, as GitHub's docs list). Don't add the CNAME file before you own the domain, or the github.io address will redirect to a dead site.
+## Domain
+Live at mycolecular.com. The `CNAME` file in the repo root holds the domain; DNS is on Cloudflare (four GitHub Pages A records for the apex, `www` CNAME to `jakeanimals123.github.io`, DNS only).
