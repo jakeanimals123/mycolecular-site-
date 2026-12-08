@@ -20,6 +20,7 @@
   EDITING TIPS
   - Anything highlighted yellow on the page has class="ph" (placeholder). Search for ph" to find them all.
   - Product categories are the <li> rows inside <ul class="catalog">. Copy a row to add one, delete one to remove it.
+  - Species popups: text for each mushroom is in species.js.
   - The inquiry form sends through Formspree form xrpkbqer.
 -->
 
@@ -93,18 +94,24 @@
     <h2>Species</h2>
     <div>
       <ul class="sp-list">
-        <li class="star">Lion's Mane</li>
-        <li>Reishi</li>
-        <li>Chaga</li>
-        <li>Cordyceps</li>
-        <li>Turkey Tail</li>
-        <li>Shiitake</li>
-        <li>Maitake</li>
-        <li>Tremella</li>
+        <li class="star"><button type="button" data-sp="lions-mane">Lion's Mane</button></li>
+        <li><button type="button" data-sp="reishi">Reishi</button></li>
+        <li><button type="button" data-sp="chaga">Chaga</button></li>
+        <li><button type="button" data-sp="cordyceps">Cordyceps</button></li>
+        <li><button type="button" data-sp="turkey-tail">Turkey Tail</button></li>
+        <li><button type="button" data-sp="shiitake">Shiitake</button></li>
+        <li><button type="button" data-sp="maitake">Maitake</button></li>
+        <li><button type="button" data-sp="tremella">Tremella</button></li>
       </ul>
+      <small>Click a species for an overview.</small>
     </div>
   </div>
 </section>
+
+<dialog id="sp-dialog" aria-labelledby="sp-title">
+  <button type="button" class="sp-close" aria-label="Close">&times;</button>
+  <div class="sp-body"></div>
+</dialog>
 
 <section class="inquiry" id="contact">
   <div class="wrap">
@@ -180,5 +187,6 @@
   });
 }
 </script>
+<script src="species.js"></script>
 </body>
 </html>
