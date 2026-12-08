@@ -125,8 +125,7 @@ const SPECIES = {
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const strip = html => { const d = document.createElement('div'); d.innerHTML = html || ''; return d.textContent.trim(); };
   const fmt = n => Number(n).toLocaleString('en-US');
-  const pubmedUrl = (term, trials) => 'https://pubmed.ncbi.nlm.nih.gov/?term=' + encodeURIComponent(term) +
-    (trials ? '&filter=pubt.clinicaltrial&filter=pubt.randomizedcontrolledtrial' : '');
+  const pubmedUrl = term => 'https://pubmed.ncbi.nlm.nih.gov/?term=' + encodeURIComponent(term);
 
   async function count(term) {
     const url = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&rettype=count&term=' + encodeURIComponent(term);
@@ -139,9 +138,8 @@ const SPECIES = {
     const set = (sel, v) => { el.querySelector(sel).textContent = v; };
     try {
       set('.n-all', fmt(await count('(' + sp.pubmed + ')')));
-      set('.n-trials', fmt(await count('(' + sp.pubmed + ') AND (clinicaltrial[pt] OR randomizedcontrolledtrial[pt])')));
     } catch (e) {
-      el.querySelectorAll('.n-all,.n-trials').forEach(n => { if (n.textContent === '…') n.textContent = 'see PubMed'; });
+      el.querySelectorAll('.n-all').forEach(n => { if (n.textContent === '…') n.textContent = 'see PubMed'; });
     }
   }
 
@@ -177,7 +175,6 @@ const SPECIES = {
         '<h3>Amount of research</h3>' +
         '<dl class="sp-research">' +
           '<dt>Published papers</dt><dd><a class="n-all" href="' + esc(pubmedUrl(sp.pubmed)) + '" target="_blank" rel="noopener">…</a></dd>' +
-          '<dt>Clinical trials</dt><dd><a class="n-trials" href="' + esc(pubmedUrl(sp.pubmed, true)) + '" target="_blank" rel="noopener">…</a></dd>' +
         '</dl>' +
         '<p class="sp-note">Live counts from PubMed, the US National Library of Medicine database. Includes lab, animal and human studies.</p>' +
         '<h3>Key compounds</h3><ul class="sp-compounds">' +
