@@ -4,7 +4,6 @@
   - Edit the text freely. Keep it factual: no claims that a mushroom treats, cures or prevents a disease.
   - "pubmed" is the PubMed search used for the live study counts.
   - "forms" is what we currently sell for that species (shown as "Available from us").
-  - Maitake and tremella are written but not listed on the page yet. Add a product card in index.html when we carry them.
 */
 const SPECIES = {
   "lions-mane": {
@@ -57,7 +56,7 @@ const SPECIES = {
       ["Adenosine", "nucleoside, often specified on extracts"],
       ["Beta-glucans", "polysaccharides"]
     ],
-    forms: "Cordyceps militaris fruiting body extract powder, 4:1, beta-glucans tested per lot. Sold in bulk by the kilogram."
+    forms: "Two options, both 4:1 extract powder, sold in bulk by the kilogram: Cordyceps militaris (fruiting body) and Cordyceps sinensis CS-4 (fermented mycelium, not fruiting body)."
   },
   "turkey-tail": {
     name: "Turkey Tail",
@@ -83,7 +82,7 @@ const SPECIES = {
       ["Eritadenine", "an amino acid derivative"],
       ["Ergothioneine", "an amino acid found in many mushrooms"]
     ],
-    forms: "Fruiting body extract powder, 10% polysaccharides. Sold in bulk by the kilogram."
+    forms: "Fruiting body extract powder, in two grades: 10% polysaccharides, or 4:1 extract with beta-glucans tested per lot. Sold in bulk by the kilogram."
   },
   "maitake": {
     name: "Maitake",
@@ -96,7 +95,7 @@ const SPECIES = {
       ["Beta-glucans", "polysaccharides"],
       ["Ergothioneine", "an amino acid found in many mushrooms"]
     ],
-    forms: "Fruiting body powder, extracts, capsules, blends."
+    forms: "Fruiting body extract powder, 4:1, beta-glucans tested per lot. 100% fruiting body, no carriers or fillers. Sold in bulk by the kilogram."
   },
   "tremella": {
     name: "Tremella",
@@ -108,7 +107,33 @@ const SPECIES = {
       ["Tremella polysaccharides", "water-holding polysaccharides used in skin care"],
       ["Glucuronoxylomannan", "the main structural polysaccharide"]
     ],
-    forms: "Fruiting body powder, extracts, blends."
+    forms: "Fruiting body extract powder, 4:1, beta-glucans tested per lot. 100% fruiting body, no carriers or fillers. Sold in bulk by the kilogram."
+  },
+  "agaricus": {
+    name: "Agaricus (ABM)",
+    latin: "Agaricus blazei / A. subrufescens",
+    pubmed: '"Agaricus blazei" OR "Agaricus subrufescens" OR "Agaricus brasiliensis"',
+    overview: "A white button-type mushroom with an almond smell, sold as ABM (Agaricus blazei Murrill) or almond mushroom. First collected in Brazil and now cultivated mainly in Brazil, China and Japan. The correct scientific name is debated, so it is also listed as A. subrufescens or A. brasiliensis.",
+    traditional: "Eaten locally in Brazil. Became popular in Japan from the 1960s onward, where it is called himematsutake, mostly as a food and tea.",
+    compounds: [
+      ["Beta-glucans", "polysaccharides, the usual spec on extracts"],
+      ["Ergosterol", "a sterol found in mushrooms"],
+      ["Agaritine", "a compound naturally present in Agaricus mushrooms"]
+    ],
+    forms: "Fruiting body extract powder, 4:1, beta-glucans tested per lot. 100% fruiting body, no carriers or fillers. Sold in bulk by the kilogram."
+  },
+  "oyster": {
+    name: "Oyster",
+    latin: "Pleurotus ostreatus",
+    pubmed: '"Pleurotus ostreatus"',
+    overview: "A fan-shaped culinary mushroom that grows in shelves on dead hardwood in temperate forests worldwide. One of the easiest and cheapest mushrooms to cultivate, grown on straw, sawdust or coffee grounds.",
+    traditional: "A common food mushroom in Europe and Asia. Cultivated commercially since the early 20th century.",
+    compounds: [
+      ["Beta-glucans", "polysaccharides, including pleuran"],
+      ["Ergothioneine", "an amino acid found in many mushrooms"],
+      ["Lovastatin", "found naturally in small amounts"]
+    ],
+    forms: "Fruiting body extract powder, 4:1, beta-glucans tested per lot. 100% fruiting body, no carriers or fillers. Sold in bulk by the kilogram."
   }
 };
 

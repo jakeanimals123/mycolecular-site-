@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mycolecular Wholesale Mushrooms</title>
-<meta name="description" content="Mycolecular LLC supplies bulk mushroom extracts to businesses: lion's mane, reishi, cordyceps, chaga, turkey tail and shiitake, plus mushroom coffee.">
+<meta name="description" content="Mycolecular LLC supplies bulk mushroom extracts to businesses: lion's mane, reishi, cordyceps, chaga, turkey tail, shiitake, maitake, agaricus, oyster and tremella, plus mushroom coffee.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=6">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -21,8 +21,7 @@
   - Anything highlighted yellow on the page has class="ph" (placeholder). Search for ph" to find them all.
   - Products are the <li class="card"> blocks inside <ul class="cards">. To add a product: copy a card, change the text,
     and add a matching checkbox under "Interested in". The card's Details button opens the popup for its data-sp key in species.js.
-  - Species popups: text for each mushroom is in species.js. Maitake and tremella are already written there
-    and only show once a card for them is added.
+  - Species popups: text for each mushroom is in species.js.
   - The inquiry form sends through Formspree form xrpkbqer.
 -->
 
@@ -47,7 +46,7 @@
       </div>
       <dl>
         <dt>Company</dt><dd>Mycolecular LLC</dd>
-        <dt>Species</dt><dd>6 functional mushrooms</dd>
+        <dt>Products</dt><dd>11 mushroom extracts, 1 coffee blend</dd>
         <dt>Sold</dt><dd>Bulk powder, by the kg</dd>
         <dt>Ships to</dt><dd>United States</dd>
         <dt>Based in</dt><dd>Atlanta, Georgia</dd>
@@ -88,6 +87,13 @@
         <button type="button" data-sp="cordyceps">Details</button>
       </li>
       <li class="card">
+        <h3>Cordyceps Sinensis CS-4 extract</h3>
+        <p class="latin">Cordyceps sinensis, CS-4 strain</p>
+        <p class="part">Mycelium &middot; powder</p>
+        <ul class="badges"><li>4:1 extract</li></ul>
+        <button type="button" data-sp="cordyceps">Details</button>
+      </li>
+      <li class="card">
         <h3>Chaga extract</h3>
         <p class="latin">Inonotus obliquus</p>
         <p class="part">Sclerotium &middot; powder</p>
@@ -105,8 +111,36 @@
         <h3>Shiitake extract</h3>
         <p class="latin">Lentinula edodes</p>
         <p class="part">Fruiting body &middot; powder</p>
-        <ul class="badges"><li>10% polysaccharides</li></ul>
+        <ul class="badges"><li>10% polysaccharides</li><li>4:1 extract</li></ul>
         <button type="button" data-sp="shiitake">Details</button>
+      </li>
+      <li class="card">
+        <h3>Maitake extract</h3>
+        <p class="latin">Grifola frondosa</p>
+        <p class="part">Fruiting body &middot; powder</p>
+        <ul class="badges"><li>4:1 extract</li></ul>
+        <button type="button" data-sp="maitake">Details</button>
+      </li>
+      <li class="card">
+        <h3>Agaricus (ABM) extract</h3>
+        <p class="latin">Agaricus blazei</p>
+        <p class="part">Fruiting body &middot; powder</p>
+        <ul class="badges"><li>4:1 extract</li></ul>
+        <button type="button" data-sp="agaricus">Details</button>
+      </li>
+      <li class="card">
+        <h3>Oyster extract</h3>
+        <p class="latin">Pleurotus ostreatus</p>
+        <p class="part">Fruiting body &middot; powder</p>
+        <ul class="badges"><li>4:1 extract</li></ul>
+        <button type="button" data-sp="oyster">Details</button>
+      </li>
+      <li class="card">
+        <h3>Tremella extract</h3>
+        <p class="latin">Tremella fuciformis</p>
+        <p class="part">Fruiting body &middot; powder</p>
+        <ul class="badges"><li>4:1 extract</li></ul>
+        <button type="button" data-sp="tremella">Details</button>
       </li>
       <li class="card">
         <h3>Mushroom coffee blend</h3>
@@ -166,6 +200,11 @@
           <label><input type="checkbox" name="interest" value="Chaga extract">Chaga extract</label>
           <label><input type="checkbox" name="interest" value="Shiitake extract">Shiitake extract</label>
           <label><input type="checkbox" name="interest" value="Cordyceps Militaris extract">Cordyceps Militaris extract</label>
+          <label><input type="checkbox" name="interest" value="Cordyceps Sinensis CS-4 extract">Cordyceps Sinensis CS-4 extract</label>
+          <label><input type="checkbox" name="interest" value="Maitake extract">Maitake extract</label>
+          <label><input type="checkbox" name="interest" value="Agaricus (ABM) extract">Agaricus (ABM) extract</label>
+          <label><input type="checkbox" name="interest" value="Oyster extract">Oyster extract</label>
+          <label><input type="checkbox" name="interest" value="Tremella extract">Tremella extract</label>
           <label><input type="checkbox" name="interest" value="Mushroom coffee blend">Mushroom coffee blend</label>
           <label><input type="checkbox" name="interest" value="Something not listed">Something not listed</label>
         </div>
@@ -201,6 +240,6 @@
   });
 }
 </script>
-<script src="species.js?v=5"></script>
+<script src="species.js?v=6"></script>
 </body>
 </html>
