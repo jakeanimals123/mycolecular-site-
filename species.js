@@ -4,7 +4,7 @@
   - Edit the text freely. Keep it factual: no claims that a mushroom treats, cures or prevents a disease.
   - "pubmed" is the PubMed search used for the live study counts.
   - "forms" is what we currently sell for that species (shown as "Available from us").
-  - Cordyceps, maitake and tremella are written but not listed on the page yet. Add a button in index.html when we carry them.
+  - Maitake and tremella are written but not listed on the page yet. Add a product card in index.html when we carry them.
 */
 const SPECIES = {
   "lions-mane": {
@@ -18,7 +18,7 @@ const SPECIES = {
       ["Erinacines", "found in the mycelium"],
       ["Beta-glucans", "polysaccharides, the usual spec on extracts"]
     ],
-    forms: "Fruiting body extract powder, 10% polysaccharides. Sold in bulk by the kilogram."
+    forms: "Fruiting body extract powder, in two grades: 10% polysaccharides, or 4:1 extract with beta-glucans tested per lot. Sold in bulk by the kilogram."
   },
   "reishi": {
     name: "Reishi",
@@ -31,7 +31,7 @@ const SPECIES = {
       ["Beta-glucans", "polysaccharides"],
       ["Sterols", "including ergosterol"]
     ],
-    forms: "Fruiting body extract powder, 10% polysaccharides. Sold in bulk by the kilogram."
+    forms: "Fruiting body extract powder, in two grades: 10% polysaccharides, or 4:1 extract with beta-glucans tested per lot. Sold in bulk by the kilogram."
   },
   "chaga": {
     name: "Chaga",
@@ -44,7 +44,7 @@ const SPECIES = {
       ["Polyphenols and melanin", "give chaga its dark colour"],
       ["Beta-glucans", "polysaccharides"]
     ],
-    forms: "Sclerotium extract powder, 10% polysaccharides. Sold in bulk by the kilogram."
+    forms: "Sclerotium extract powder, in two grades: 10% polysaccharides, or 4:1 extract with beta-glucans tested per lot. Sold in bulk by the kilogram."
   },
   "cordyceps": {
     name: "Cordyceps",
@@ -57,7 +57,7 @@ const SPECIES = {
       ["Adenosine", "nucleoside, often specified on extracts"],
       ["Beta-glucans", "polysaccharides"]
     ],
-    forms: "Fruiting body powder (militaris), CS-4 mycelium powder, extracts, capsules, coffee blends."
+    forms: "Cordyceps militaris fruiting body extract powder, 4:1, beta-glucans tested per lot. Sold in bulk by the kilogram."
   },
   "turkey-tail": {
     name: "Turkey Tail",
@@ -70,7 +70,7 @@ const SPECIES = {
       ["PSP (polysaccharopeptide)", "protein-bound polysaccharide"],
       ["Beta-glucans", "polysaccharides"]
     ],
-    forms: "Fruiting body extract powder, 10% polysaccharides. Sold in bulk by the kilogram."
+    forms: "Fruiting body extract powder, in two grades: 10% polysaccharides, or 4:1 extract with beta-glucans tested per lot. Sold in bulk by the kilogram."
   },
   "shiitake": {
     name: "Shiitake",
