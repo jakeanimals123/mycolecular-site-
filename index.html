@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mycolecular Wholesale Mushrooms</title>
-<meta name="description" content="Mycolecular LLC supplies bulk mushroom extracts to businesses: reishi, shiitake, lion's mane, turkey tail and chaga, 10% polysaccharides.">
+<meta name="description" content="Mycolecular LLC supplies bulk mushroom extracts to businesses: lion's mane, reishi, cordyceps, chaga, turkey tail and shiitake, plus mushroom coffee.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -19,10 +19,10 @@
 <!--
   EDITING TIPS
   - Anything highlighted yellow on the page has class="ph" (placeholder). Search for ph" to find them all.
-  - Products are the <li> rows inside <ul class="catalog">. To add a product: copy a row, add a matching checkbox under "Interested in",
-    and if it is a new species add a <li> to the Species list (its data-sp must match a key in species.js).
-  - Species popups: text for each mushroom is in species.js. Extra species already written there (cordyceps, maitake, tremella)
-    only show once a button for them is added to the Species list.
+  - Products are the <li class="card"> blocks inside <ul class="cards">. To add a product: copy a card, change the text,
+    and add a matching checkbox under "Interested in". The card's Details button opens the popup for its data-sp key in species.js.
+  - Species popups: text for each mushroom is in species.js. Maitake and tremella are already written there
+    and only show once a card for them is added.
   - The inquiry form sends through Formspree form xrpkbqer.
 -->
 
@@ -47,7 +47,7 @@
       </div>
       <dl>
         <dt>Company</dt><dd>Mycolecular LLC</dd>
-        <dt>Species</dt><dd>5 functional mushrooms</dd>
+        <dt>Species</dt><dd>6 functional mushrooms</dd>
         <dt>Sold</dt><dd>Bulk powder, by the kg</dd>
         <dt>Ships to</dt><dd>United States</dd>
         <dt>Based in</dt><dd>Atlanta, Georgia</dd>
@@ -60,46 +60,63 @@
   <div class="wrap">
     <div class="head">
       <h2>Products</h2>
-      <p>Pricing on request. More products coming.</p>
+      <p>Bulk powder by the kg. Pricing on request. More products coming.</p>
     </div>
-    <ul class="catalog">
-      <li>
-        <h3>Reishi extract</h3>
-        <p><span class="spec">Ganoderma lucidum &middot; fruiting body &middot; 10% polysaccharides &middot; powder</span></p>
-      </li>
-      <li>
+    <!-- PRODUCT CARDS: one <li class="card"> per product. To add one, copy a card and change the text.
+         data-sp on the Details button must match a key in species.js (that opens the popup).
+         Badges are the grades we can supply. Also add a matching checkbox under "Interested in". -->
+    <ul class="cards">
+      <li class="card">
         <h3>Lion's Mane extract</h3>
-        <p><span class="spec">Hericium erinaceus &middot; fruiting body &middot; 10% polysaccharides &middot; powder</span></p>
+        <p class="latin">Hericium erinaceus</p>
+        <p class="part">Fruiting body &middot; powder</p>
+        <ul class="badges"><li>10% polysaccharides</li><li>4:1 extract</li></ul>
+        <button type="button" data-sp="lions-mane">Details</button>
       </li>
-      <li>
-        <h3>Turkey Tail extract</h3>
-        <p><span class="spec">Trametes versicolor &middot; fruiting body &middot; 10% polysaccharides &middot; powder</span></p>
+      <li class="card">
+        <h3>Reishi extract</h3>
+        <p class="latin">Ganoderma lucidum</p>
+        <p class="part">Fruiting body &middot; powder</p>
+        <ul class="badges"><li>10% polysaccharides</li><li>4:1 extract</li></ul>
+        <button type="button" data-sp="reishi">Details</button>
       </li>
-      <li>
+      <li class="card">
+        <h3>Cordyceps Militaris extract</h3>
+        <p class="latin">Cordyceps militaris</p>
+        <p class="part">Fruiting body &middot; powder</p>
+        <ul class="badges"><li>4:1 extract</li></ul>
+        <button type="button" data-sp="cordyceps">Details</button>
+      </li>
+      <li class="card">
         <h3>Chaga extract</h3>
-        <p><span class="spec">Inonotus obliquus &middot; sclerotium &middot; 10% polysaccharides &middot; powder</span></p>
+        <p class="latin">Inonotus obliquus</p>
+        <p class="part">Sclerotium &middot; powder</p>
+        <ul class="badges"><li>10% polysaccharides</li><li>4:1 extract</li></ul>
+        <button type="button" data-sp="chaga">Details</button>
       </li>
-      <li>
+      <li class="card">
+        <h3>Turkey Tail extract</h3>
+        <p class="latin">Trametes versicolor</p>
+        <p class="part">Fruiting body &middot; powder</p>
+        <ul class="badges"><li>10% polysaccharides</li><li>4:1 extract</li></ul>
+        <button type="button" data-sp="turkey-tail">Details</button>
+      </li>
+      <li class="card">
         <h3>Shiitake extract</h3>
-        <p><span class="spec">Lentinula edodes &middot; fruiting body &middot; 10% polysaccharides &middot; powder</span></p>
+        <p class="latin">Lentinula edodes</p>
+        <p class="part">Fruiting body &middot; powder</p>
+        <ul class="badges"><li>10% polysaccharides</li></ul>
+        <button type="button" data-sp="shiitake">Details</button>
+      </li>
+      <li class="card">
+        <h3>Mushroom coffee blend</h3>
+        <p class="latin">Coffee with mushroom extracts</p>
+        <p class="part">Ground blend &middot; bulk</p>
+        <ul class="badges"><li>Spec on request</li></ul>
+        <a href="#contact" class="card-link">Ask about it</a>
       </li>
     </ul>
-  </div>
-</section>
-
-<section class="species">
-  <div class="wrap">
-    <h2>Species</h2>
-    <div>
-      <ul class="sp-list">
-        <li class="star"><button type="button" data-sp="lions-mane">Lion's Mane</button></li>
-        <li><button type="button" data-sp="reishi">Reishi</button></li>
-        <li><button type="button" data-sp="turkey-tail">Turkey Tail</button></li>
-        <li><button type="button" data-sp="chaga">Chaga</button></li>
-        <li><button type="button" data-sp="shiitake">Shiitake</button></li>
-      </ul>
-      <small>Click a species for an overview.</small>
-    </div>
+    <p class="cards-note">Click Details for an overview of each species. Certificates of analysis available on request.</p>
   </div>
 </section>
 
@@ -148,6 +165,8 @@
           <label><input type="checkbox" name="interest" value="Turkey Tail extract">Turkey Tail extract</label>
           <label><input type="checkbox" name="interest" value="Chaga extract">Chaga extract</label>
           <label><input type="checkbox" name="interest" value="Shiitake extract">Shiitake extract</label>
+          <label><input type="checkbox" name="interest" value="Cordyceps Militaris extract">Cordyceps Militaris extract</label>
+          <label><input type="checkbox" name="interest" value="Mushroom coffee blend">Mushroom coffee blend</label>
           <label><input type="checkbox" name="interest" value="Something not listed">Something not listed</label>
         </div>
       </fieldset>
@@ -182,6 +201,6 @@
   });
 }
 </script>
-<script src="species.js?v=4"></script>
+<script src="species.js?v=5"></script>
 </body>
 </html>
