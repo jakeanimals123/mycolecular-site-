@@ -8,7 +8,7 @@ Plain HTML and CSS, no build step. Works on GitHub Pages as is.
 
 ## Editing
 - Every yellow highlighted bit on the page is a placeholder. In `index.html`, search for `class="ph"` to find them. When you fill one in, remove the `<span class="ph">` wrapper.
-- Product categories are the `<li>` rows inside `<ul class="catalog">`. Copy one to add a category, delete one to remove it.
+- Products are the `<li>` rows inside `<ul class="catalog">`. To add one: copy a row, add a matching checkbox in the form, and for a new species add a button to the Species list (its `data-sp` must match a key in `species.js`).
 
 ## Turn on the inquiry form (Formspree, free tier)
 1. Sign up at https://formspree.io and create a new form with the email you want inquiries sent to.

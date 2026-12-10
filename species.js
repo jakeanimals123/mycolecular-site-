@@ -3,6 +3,8 @@
   - Each entry below is one mushroom. The key (e.g. "lions-mane") matches data-sp="..." on the list in index.html.
   - Edit the text freely. Keep it factual: no claims that a mushroom treats, cures or prevents a disease.
   - "pubmed" is the PubMed search used for the live study counts.
+  - "forms" is what we currently sell for that species (shown as "Available from us").
+  - Cordyceps, maitake and tremella are written but not listed on the page yet. Add a button in index.html when we carry them.
 */
 const SPECIES = {
   "lions-mane": {
@@ -16,7 +18,7 @@ const SPECIES = {
       ["Erinacines", "found in the mycelium"],
       ["Beta-glucans", "polysaccharides, the usual spec on extracts"]
     ],
-    forms: "Fruiting body powder, mycelium powder, hot water and dual extracts, capsules, coffee blends."
+    forms: "Fruiting body extract powder, 10% polysaccharides. Sold in bulk by the kilogram."
   },
   "reishi": {
     name: "Reishi",
@@ -29,7 +31,7 @@ const SPECIES = {
       ["Beta-glucans", "polysaccharides"],
       ["Sterols", "including ergosterol"]
     ],
-    forms: "Fruiting body powder, hot water and dual extracts, tinctures, capsules, coffee blends."
+    forms: "Fruiting body extract powder, 10% polysaccharides. Sold in bulk by the kilogram."
   },
   "chaga": {
     name: "Chaga",
@@ -42,7 +44,7 @@ const SPECIES = {
       ["Polyphenols and melanin", "give chaga its dark colour"],
       ["Beta-glucans", "polysaccharides"]
     ],
-    forms: "Sclerotium chunks and powder, hot water and dual extracts, tinctures, capsules, coffee blends."
+    forms: "Sclerotium extract powder, 10% polysaccharides. Sold in bulk by the kilogram."
   },
   "cordyceps": {
     name: "Cordyceps",
@@ -68,7 +70,7 @@ const SPECIES = {
       ["PSP (polysaccharopeptide)", "protein-bound polysaccharide"],
       ["Beta-glucans", "polysaccharides"]
     ],
-    forms: "Fruiting body powder, mycelium powder, hot water extracts, tinctures, capsules."
+    forms: "Fruiting body extract powder, 10% polysaccharides. Sold in bulk by the kilogram."
   },
   "shiitake": {
     name: "Shiitake",
@@ -81,7 +83,7 @@ const SPECIES = {
       ["Eritadenine", "an amino acid derivative"],
       ["Ergothioneine", "an amino acid found in many mushrooms"]
     ],
-    forms: "Fruiting body powder, extracts, capsules, blends."
+    forms: "Fruiting body extract powder, 10% polysaccharides. Sold in bulk by the kilogram."
   },
   "maitake": {
     name: "Maitake",
@@ -150,7 +152,7 @@ const SPECIES = {
         '<h3>Key compounds</h3><ul class="sp-compounds">' +
           sp.compounds.map(c => '<li><strong>' + esc(c[0]) + '</strong> <span>' + esc(c[1]) + '</span></li>').join('') +
         '</ul>' +
-        '<h3>Available as</h3><p>' + esc(sp.forms) + '</p>' +
+        '<h3>Available from us</h3><p>' + esc(sp.forms) + '</p>' +
         '<a class="btn sp-price" href="#contact">Request pricing</a>' +
         '<p class="sp-note">These statements have not been evaluated by the Food and Drug Administration. Products are not intended to diagnose, treat, cure or prevent any disease.</p>' +
       '</div>';
