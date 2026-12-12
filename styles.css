@@ -12,6 +12,7 @@ LAYOUT: hairline rules, square corners, left-aligned columns.
   --soft:light-dark(#5c5a55,#a9a69e);
   --rule:light-dark(#111110,#f1efe9);
   --hair:light-dark(#dcd9d2,#33322f);
+  --tint:light-dark(#f0efec,#1c1b19);
   --accent:#e2701d;
 }
 :root[data-theme=light]{color-scheme:light}
@@ -39,7 +40,7 @@ header{border-bottom:1px solid var(--rule);background:var(--bg);position:sticky;
 .nav a:not(.logo):not(.btn):hover{text-decoration:underline;text-underline-offset:4px}
 
 /* Hero */
-.hero{padding-top:clamp(40px,6vw,80px);border-bottom:1px solid var(--rule)}
+.hero{padding-top:clamp(40px,6vw,80px);border-bottom:1px solid var(--rule);background:var(--tint)}
 .mark{font-weight:800;font-size:clamp(40px,12vw,170px);line-height:.85;letter-spacing:-.045em;margin:0 0 clamp(24px,4vw,48px)}
 .mark span{color:var(--accent)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end}
@@ -76,7 +77,7 @@ header{border-bottom:1px solid var(--rule);background:var(--bg);position:sticky;
 .cards-note{margin:20px 0 0;font-size:14px;color:var(--soft)}
 
 /* Inquiry */
-.inquiry .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(32px,6vw,88px)}
+.inquiry .box{border:1px solid var(--rule);background:var(--tint);padding:clamp(24px,4vw,56px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(32px,6vw,88px)}
 .inquiry h2{margin-bottom:16px}
 .contact{margin:28px 0 0;display:grid;grid-template-columns:auto 1fr;gap:10px 20px;font-size:16px}
 .contact dt{color:var(--soft)}
@@ -100,7 +101,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-bet
 footer p{margin:0;max-width:70ch}
 
 @media (max-width:820px){
-  .hero-grid,.inquiry .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero-grid,.inquiry .box{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:600px){
   form{grid-template-columns:minmax(0,1fr)}
