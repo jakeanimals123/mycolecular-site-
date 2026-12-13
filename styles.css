@@ -61,7 +61,7 @@ header{border-bottom:1px solid var(--rule);background:var(--bg);position:sticky;
 
 /* Product cards */
 .cards{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
-.card{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:28px 20px 20px;border:1px solid var(--hair);background:var(--bg);transition:border-color .15s}
+.card{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:28px 20px 20px;border:1px solid var(--hair);background:var(--tint);transition:border-color .15s}
 .card:hover{border-color:var(--rule)}
 .card::before{content:"";width:28px;height:4px;background:var(--accent);margin-bottom:22px}
 .card h3{font-size:20px;line-height:1.2;letter-spacing:-.01em}
