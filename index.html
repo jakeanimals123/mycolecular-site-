@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=8">
+<link rel="stylesheet" href="styles.css?v=9">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -46,7 +46,7 @@
       </div>
       <dl>
         <dt>Company</dt><dd>Mycolecular LLC</dd>
-        <dt>Products</dt><dd>11 mushroom extracts, 1 coffee blend</dd>
+        <dt>Products</dt><dd>11 extracts, 4 mushroom powders, 1 coffee blend</dd>
         <dt>Ships to</dt><dd>United States</dd>
         <dt>Based in</dt><dd>Atlanta, Georgia</dd>
       </dl>
@@ -60,29 +60,34 @@
       <h2>Products</h2>
       <p>Bulk powder by the kg. Pricing on request. More products coming.</p>
     </div>
-    <!-- PRODUCT CARDS: one <li class="card"> per product. To add one, copy a card and change the text.
+    <!-- PRODUCT CATEGORIES: each <div class="cat"> holds a <ul class="cards">, one <li class="card"> per product.
+         To add one, copy a card into the right category, change the text and the count in its heading.
          data-sp on the Details button must match a key in species.js (that opens the popup).
          Badges are the grades we can supply. Also add a matching checkbox under "Interested in". -->
-    <ul class="cards">
+    <nav class="cat-nav" aria-label="Product categories"><a href="#extracts">Extracts</a><a href="#powders">Mushroom powders</a><a href="#other">Other products</a></nav>
+    <div class="cat" id="extracts">
+      <h3 class="cat-title">Extracts <span>11</span></h3>
+      <p class="cat-note">Concentrated hot water extracts. Full spectrum grades are made from mycelium grown on organic grain in the USA and include the grain.</p>
+      <ul class="cards">
       <li class="card">
         <h3>Lion's Mane extract</h3>
         <p class="latin">Hericium erinaceus</p>
-        <p class="part">Fruiting body &middot; powder</p>
-        <ul class="badges"><li>10% polysaccharides</li><li>4:1 extract</li></ul>
+        <p class="part">Fruiting body or mycelium &middot; powder</p>
+        <ul class="badges"><li>10% polysaccharides</li><li>4:1 extract</li><li>2:1 extract, organic</li><li>2:1 full spectrum, organic</li></ul>
         <button type="button" data-sp="lions-mane">Details</button>
       </li>
       <li class="card">
         <h3>Reishi extract</h3>
         <p class="latin">Ganoderma lucidum</p>
-        <p class="part">Fruiting body &middot; powder</p>
-        <ul class="badges"><li>10% polysaccharides</li><li>4:1 extract</li></ul>
+        <p class="part">Fruiting body or mycelium &middot; powder</p>
+        <ul class="badges"><li>10% polysaccharides</li><li>4:1 extract</li><li>2:1 extract, organic</li><li>2:1 full spectrum, organic</li></ul>
         <button type="button" data-sp="reishi">Details</button>
       </li>
       <li class="card">
         <h3>Cordyceps Militaris extract</h3>
         <p class="latin">Cordyceps militaris</p>
-        <p class="part">Fruiting body &middot; powder</p>
-        <ul class="badges"><li>4:1 extract</li></ul>
+        <p class="part">Fruiting body or mycelium &middot; powder</p>
+        <ul class="badges"><li>4:1 extract</li><li>2:1 extract, organic</li><li>2:1 full spectrum, organic</li></ul>
         <button type="button" data-sp="cordyceps">Details</button>
       </li>
       <li class="card">
@@ -96,7 +101,7 @@
         <h3>Chaga extract</h3>
         <p class="latin">Inonotus obliquus</p>
         <p class="part">Sclerotium &middot; powder</p>
-        <ul class="badges"><li>10% polysaccharides</li><li>4:1 extract</li></ul>
+        <ul class="badges"><li>10% polysaccharides</li><li>4:1 extract</li><li>2:1 extract, organic</li></ul>
         <button type="button" data-sp="chaga">Details</button>
       </li>
       <li class="card">
@@ -141,6 +146,45 @@
         <ul class="badges"><li>4:1 extract</li></ul>
         <button type="button" data-sp="tremella">Details</button>
       </li>
+      </ul>
+    </div>
+    <div class="cat" id="powders">
+      <h3 class="cat-title">Mushroom powders <span>4</span></h3>
+      <p class="cat-note">Whole, non-extracted mushroom powder. The mycelium powders include the organic grain they are grown on.</p>
+      <ul class="cards">
+      <li class="card">
+        <h3>Lion's Mane powder</h3>
+        <p class="latin">Hericium erinaceus</p>
+        <p class="part">Mycelium on organic sorghum &middot; whole powder</p>
+        <ul class="badges"><li>Organic</li><li>Grown in USA</li></ul>
+        <button type="button" data-sp="lions-mane">Details</button>
+      </li>
+      <li class="card">
+        <h3>Reishi powder</h3>
+        <p class="latin">Ganoderma lucidum</p>
+        <p class="part">Mycelium on organic sorghum &middot; whole powder</p>
+        <ul class="badges"><li>Organic</li><li>Grown in USA</li></ul>
+        <button type="button" data-sp="reishi">Details</button>
+      </li>
+      <li class="card">
+        <h3>Cordyceps Militaris powder</h3>
+        <p class="latin">Cordyceps militaris</p>
+        <p class="part">Mycelium on organic sorghum &middot; whole powder</p>
+        <ul class="badges"><li>Organic</li><li>Grown in USA</li></ul>
+        <button type="button" data-sp="cordyceps">Details</button>
+      </li>
+      <li class="card">
+        <h3>Chaga powder</h3>
+        <p class="latin">Inonotus obliquus</p>
+        <p class="part">Sclerotium &middot; whole powder</p>
+        <ul class="badges"><li>Organic</li></ul>
+        <button type="button" data-sp="chaga">Details</button>
+      </li>
+      </ul>
+    </div>
+    <div class="cat" id="other">
+      <h3 class="cat-title">Other products <span>1</span></h3>
+            <ul class="cards">
       <li class="card">
         <h3>Mushroom coffee blend</h3>
         <p class="latin">Coffee with mushroom extracts</p>
@@ -148,7 +192,8 @@
         <ul class="badges"><li>Spec on request</li></ul>
         <a href="#contact" class="card-link">Ask about it</a>
       </li>
-    </ul>
+      </ul>
+    </div>
     <p class="cards-note">Click Details for an overview of each species. Certificates of analysis available on request.</p>
   </div>
 </section>
@@ -193,18 +238,29 @@
       </div>
       <fieldset class="full">
         <legend>Interested in</legend>
+        <p class="checks-cat">Extracts</p>
         <div class="checks">
-          <label><input type="checkbox" name="interest" value="Reishi extract">Reishi extract</label>
           <label><input type="checkbox" name="interest" value="Lion's Mane extract">Lion's Mane extract</label>
-          <label><input type="checkbox" name="interest" value="Turkey Tail extract">Turkey Tail extract</label>
-          <label><input type="checkbox" name="interest" value="Chaga extract">Chaga extract</label>
-          <label><input type="checkbox" name="interest" value="Shiitake extract">Shiitake extract</label>
+          <label><input type="checkbox" name="interest" value="Reishi extract">Reishi extract</label>
           <label><input type="checkbox" name="interest" value="Cordyceps Militaris extract">Cordyceps Militaris extract</label>
           <label><input type="checkbox" name="interest" value="Cordyceps Sinensis CS-4 extract">Cordyceps Sinensis CS-4 extract</label>
+          <label><input type="checkbox" name="interest" value="Chaga extract">Chaga extract</label>
+          <label><input type="checkbox" name="interest" value="Turkey Tail extract">Turkey Tail extract</label>
+          <label><input type="checkbox" name="interest" value="Shiitake extract">Shiitake extract</label>
           <label><input type="checkbox" name="interest" value="Maitake extract">Maitake extract</label>
           <label><input type="checkbox" name="interest" value="Agaricus (ABM) extract">Agaricus (ABM) extract</label>
           <label><input type="checkbox" name="interest" value="Oyster extract">Oyster extract</label>
           <label><input type="checkbox" name="interest" value="Tremella extract">Tremella extract</label>
+        </div>
+        <p class="checks-cat">Mushroom powders</p>
+        <div class="checks">
+          <label><input type="checkbox" name="interest" value="Lion's Mane powder">Lion's Mane powder</label>
+          <label><input type="checkbox" name="interest" value="Reishi powder">Reishi powder</label>
+          <label><input type="checkbox" name="interest" value="Cordyceps Militaris powder">Cordyceps Militaris powder</label>
+          <label><input type="checkbox" name="interest" value="Chaga powder">Chaga powder</label>
+        </div>
+        <p class="checks-cat">Other</p>
+        <div class="checks">
           <label><input type="checkbox" name="interest" value="Mushroom coffee blend">Mushroom coffee blend</label>
           <label><input type="checkbox" name="interest" value="Something not listed">Something not listed</label>
         </div>
