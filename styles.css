@@ -58,14 +58,15 @@ header{border-bottom:1px solid var(--rule);background:var(--bg);position:sticky;
 /* Section head */
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;padding-bottom:16px;border-bottom:2px solid var(--rule)}
 .head p{margin:0;color:var(--soft);font-size:15px}
+#products .head h2{font-size:clamp(48px,8vw,96px);font-weight:800;letter-spacing:-.035em;line-height:.95}
 
 /* Product cards */
 .cards{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
-.card{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:28px 20px 20px;border:1px solid var(--hair);background:var(--tint);transition:border-color .15s}
+.card{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px 12px 20px;border:1px solid var(--hair);background:var(--tint);transition:border-color .15s}
 .card:hover{border-color:var(--rule)}
-.card::before{content:"";width:28px;height:4px;background:var(--accent);margin-bottom:22px}
-.card h3{font-size:20px;line-height:1.2;letter-spacing:-.01em}
-.card .latin{font-style:italic;color:var(--soft);font-size:15px;margin:8px 0 2px}
+.card::before{content:"";width:28px;height:4px;background:var(--accent);margin-bottom:18px}
+.card h3{font-size:36px;line-height:1;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+.card .latin{font-style:italic;color:var(--soft);font-size:15px;margin:10px 0 2px}
 .card .part{color:var(--soft);font-size:13px;letter-spacing:.02em;margin:0 0 16px}
 .badges{list-style:none;margin:0 0 20px;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
 .badges li{font-size:13px;font-weight:600;padding:4px 10px;border:1px solid var(--accent);color:var(--ink)}
@@ -116,10 +117,6 @@ footer p{margin:0;max-width:70ch}
 .sp-text h2{font-size:clamp(30px,5vw,44px);letter-spacing:-.02em}
 .sp-latin{font-style:italic;color:var(--soft);margin:6px 0 8px}
 .sp-text h3{font-size:14px;text-transform:uppercase;letter-spacing:.06em;margin:26px 0 8px;padding-top:12px;border-top:1px solid var(--hair)}
-.sp-research{display:grid;grid-template-columns:auto 1fr;gap:4px 24px;margin:0 0 8px;align-items:baseline}
-.sp-research dt{color:var(--soft)}
-.sp-research dd{margin:0;font-weight:700;font-size:22px}
-.sp-research a{text-decoration-color:var(--accent);text-underline-offset:4px}
 .sp-note{font-size:13px;color:var(--soft)}
 .sp-compounds{margin:0 0 1em;padding-left:1.2em}
 .sp-compounds li::marker{color:var(--accent)}
