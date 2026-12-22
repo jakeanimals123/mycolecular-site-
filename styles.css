@@ -127,9 +127,9 @@ footer p{margin:0;max-width:70ch}
 .cat-nav{display:flex;flex-wrap:wrap;gap:8px 24px;margin:20px 0 0;font-weight:600;font-size:15px}
 .cat-nav a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:4px}
 .cat-nav a:hover{color:var(--accent);text-decoration-color:var(--accent)}
-.cat{margin-top:40px;scroll-margin-top:80px}
-.cat-title{font-size:24px;letter-spacing:-.01em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--rule)}
-.cat-title span{color:var(--accent);font-size:16px;font-weight:600;margin-left:6px}
+.cat{margin-top:56px;scroll-margin-top:80px}
+.cat-title{font-size:clamp(36px,5vw,56px);font-weight:800;letter-spacing:-.03em;line-height:1;margin:0;padding-bottom:14px;border-bottom:1px solid var(--rule)}
+.cat-title span{color:var(--accent);font-size:20px;font-weight:600;letter-spacing:0;margin-left:4px}
 .cat-note{margin:10px 0 0;color:var(--soft);font-size:15px;max-width:70ch}
 .cat .cards{margin-top:20px}
 .checks-cat{margin:12px 0 6px;font-size:14px;font-weight:600;color:var(--soft)}
