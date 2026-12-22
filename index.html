@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="styles.css?v=14">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -63,87 +63,76 @@
     <!-- PRODUCT CATEGORIES: each <div class="cat"> holds a <ul class="cards">, one <li class="card"> per product.
          To add one, copy a card into the right category, change the text and the count in its heading.
          data-sp on the Details button must match a key in species.js (that opens the popup).
-         Badges are the grades we can supply. Also add a matching checkbox under "Interested in". -->
+         Cards show no grades or ratios (those are quoted on request). Also add a matching checkbox under "Interested in". -->
     <nav class="cat-nav" aria-label="Product categories"><a href="#extracts">Extracts</a><a href="#powders">Mushroom powders</a><a href="#other">Other products</a></nav>
     <div class="cat" id="extracts">
       <h3 class="cat-title">Extracts <span>11</span></h3>
-      <p class="cat-note">Concentrated hot water extracts. Full spectrum grades are made from mycelium grown on organic grain in the USA and include the grain.</p>
+      <p class="cat-note">Concentrated hot water extracts. Some mycelium extracts are grown on organic grain in the USA and include the grain.</p>
       <ul class="cards">
       <li class="card">
         <h3>Lion's Mane</h3>
         <p class="latin">Hericium erinaceus</p>
         <p class="part">Fruiting body or mycelium &middot; powder</p>
-        <ul class="badges"><li>4:1 extract</li><li>2:1 extract, organic</li><li>2:1 full spectrum, organic</li></ul>
         <button type="button" data-sp="lions-mane">Details</button>
       </li>
       <li class="card">
         <h3>Reishi</h3>
         <p class="latin">Ganoderma lucidum</p>
         <p class="part">Fruiting body or mycelium &middot; powder</p>
-        <ul class="badges"><li>4:1 extract</li><li>2:1 extract, organic</li><li>2:1 full spectrum, organic</li></ul>
         <button type="button" data-sp="reishi">Details</button>
       </li>
       <li class="card">
         <h3>Cordyceps Militaris</h3>
         <p class="latin">Cordyceps militaris</p>
         <p class="part">Fruiting body or mycelium &middot; powder</p>
-        <ul class="badges"><li>4:1 extract</li><li>2:1 extract, organic</li><li>2:1 full spectrum, organic</li></ul>
         <button type="button" data-sp="cordyceps">Details</button>
       </li>
       <li class="card">
         <h3>Cordyceps Sinensis CS&#8209;4</h3>
         <p class="latin">Cordyceps sinensis, CS&#8209;4 strain</p>
         <p class="part">Mycelium &middot; powder</p>
-        <ul class="badges"><li>4:1 extract</li></ul>
         <button type="button" data-sp="cordyceps">Details</button>
       </li>
       <li class="card">
         <h3>Chaga</h3>
         <p class="latin">Inonotus obliquus</p>
         <p class="part">Sclerotium &middot; powder</p>
-        <ul class="badges"><li>4:1 extract</li><li>2:1 extract, organic</li></ul>
         <button type="button" data-sp="chaga">Details</button>
       </li>
       <li class="card">
         <h3>Turkey Tail</h3>
         <p class="latin">Trametes versicolor</p>
         <p class="part">Fruiting body &middot; powder</p>
-        <ul class="badges"><li>4:1 extract</li></ul>
         <button type="button" data-sp="turkey-tail">Details</button>
       </li>
       <li class="card">
         <h3>Shiitake</h3>
         <p class="latin">Lentinula edodes</p>
         <p class="part">Fruiting body &middot; powder</p>
-        <ul class="badges"><li>4:1 extract</li></ul>
         <button type="button" data-sp="shiitake">Details</button>
       </li>
       <li class="card">
         <h3>Maitake</h3>
         <p class="latin">Grifola frondosa</p>
         <p class="part">Fruiting body &middot; powder</p>
-        <ul class="badges"><li>4:1 extract</li></ul>
         <button type="button" data-sp="maitake">Details</button>
       </li>
       <li class="card">
         <h3>Agaricus (ABM)</h3>
         <p class="latin">Agaricus blazei</p>
         <p class="part">Fruiting body &middot; powder</p>
-        <ul class="badges"><li>4:1 extract</li></ul>
         <button type="button" data-sp="agaricus">Details</button>
       </li>
       <li class="card">
         <h3>Oyster</h3>
         <p class="latin">Pleurotus ostreatus</p>
         <p class="part">Fruiting body &middot; powder</p>
-        <ul class="badges"><li>4:1 extract</li></ul>
         <button type="button" data-sp="oyster">Details</button>
       </li>
       <li class="card">
         <h3>Tremella</h3>
         <p class="latin">Tremella fuciformis</p>
         <p class="part">Fruiting body &middot; powder</p>
-        <ul class="badges"><li>4:1 extract</li></ul>
         <button type="button" data-sp="tremella">Details</button>
       </li>
       </ul>
@@ -156,28 +145,24 @@
         <h3>Lion's Mane</h3>
         <p class="latin">Hericium erinaceus</p>
         <p class="part">Mycelium on organic sorghum &middot; whole powder</p>
-        <ul class="badges"><li>Organic</li><li>Grown in USA</li></ul>
         <button type="button" data-sp="lions-mane">Details</button>
       </li>
       <li class="card">
         <h3>Reishi</h3>
         <p class="latin">Ganoderma lucidum</p>
         <p class="part">Mycelium on organic sorghum &middot; whole powder</p>
-        <ul class="badges"><li>Organic</li><li>Grown in USA</li></ul>
         <button type="button" data-sp="reishi">Details</button>
       </li>
       <li class="card">
         <h3>Cordyceps Militaris</h3>
         <p class="latin">Cordyceps militaris</p>
         <p class="part">Mycelium on organic sorghum &middot; whole powder</p>
-        <ul class="badges"><li>Organic</li><li>Grown in USA</li></ul>
         <button type="button" data-sp="cordyceps">Details</button>
       </li>
       <li class="card">
         <h3>Chaga</h3>
         <p class="latin">Inonotus obliquus</p>
         <p class="part">Sclerotium &middot; whole powder</p>
-        <ul class="badges"><li>Organic</li></ul>
         <button type="button" data-sp="chaga">Details</button>
       </li>
       </ul>
@@ -189,7 +174,6 @@
         <h3>Mushroom coffee blend</h3>
         <p class="latin">Coffee with mushroom extracts</p>
         <p class="part">Ground blend &middot; bulk</p>
-        <ul class="badges"><li>Spec on request</li></ul>
         <a href="#contact" class="card-link">Ask about it</a>
       </li>
       </ul>

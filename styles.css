@@ -70,8 +70,6 @@ header{border-bottom:1px solid var(--rule);background:var(--bg);position:sticky;
 .card h3{font-size:36px;line-height:1;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
 .card .latin{font-style:italic;color:var(--soft);font-size:15px;margin:10px 0 2px}
 .card .part{color:var(--soft);font-size:13px;letter-spacing:.02em;margin:0 0 16px}
-.badges{list-style:none;margin:0 0 20px;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
-.badges li{font-size:13px;font-weight:600;padding:4px 10px;border:1px solid var(--accent);color:var(--ink)}
 .card button,.card .card-link{margin-top:auto;font:600 14px Archivo,sans-serif;color:var(--ink);background:none;border:0;padding:6px 2px;cursor:pointer;text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:4px}
 .card button::after,.card .card-link::after{content:"";position:absolute;inset:0}
 .card:hover button,.card:hover .card-link{color:var(--accent);text-decoration-color:var(--accent)}
