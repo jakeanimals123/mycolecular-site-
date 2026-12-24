@@ -46,8 +46,7 @@ header{border-bottom:1px solid var(--rule);background:var(--bg);position:sticky;
 .mark span{color:var(--accent)}
 .hero .tag{font-weight:700;font-size:calc(var(--m)*.387);line-height:1.1;letter-spacing:-.035em;margin:calc(var(--m)*.12) 0 0;max-width:none;width:fit-content;white-space:nowrap}
 .hero .tag em{color:var(--accent);font-style:normal}
-.under{contain:inline-size;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;border-top:2px solid var(--rule);margin:clamp(28px,4vw,52px) calc(var(--m)*.02) 0 0;padding-top:22px}
-.hero .sub{font-size:18px;color:var(--soft);margin:0 0 24px;max-width:46ch;text-wrap:pretty}
+.under{contain:inline-size;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;justify-items:start;gap:24px 48px;border-top:2px solid var(--rule);margin:clamp(28px,4vw,52px) calc(var(--m)*.02) 0 0;padding-top:22px}
 .hero address{display:flex;flex-direction:column;font-style:normal;font-weight:700;font-size:20px;line-height:1.45;letter-spacing:-.015em;text-align:right}
 .hero address a{text-decoration:none}
 .hero address a:hover{color:var(--accent)}
