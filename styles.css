@@ -6,17 +6,15 @@ COLOUR and TYPE: paper white, ink black, one chanterelle orange. Archivo through
 LAYOUT: hairline rules, square corners, left-aligned columns.
 */
 :root{
-  color-scheme:light dark;
-  --bg:light-dark(#ffffff,#111110);
-  --ink:light-dark(#111110,#f1efe9);
-  --soft:light-dark(#5c5a55,#a9a69e);
-  --rule:light-dark(#111110,#f1efe9);
-  --hair:light-dark(#dcd9d2,#33322f);
-  --tint:light-dark(#f0efec,#1c1b19);
+  color-scheme:only light;
+  --bg:#ffffff;
+  --ink:#111110;
+  --soft:#5c5a55;
+  --rule:#111110;
+  --hair:#dcd9d2;
+  --tint:#f0efec;
   --accent:#e2701d;
 }
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
