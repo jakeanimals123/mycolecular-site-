@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=21">
+<link rel="stylesheet" href="styles.css?v=22">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -59,6 +59,7 @@
     </div>
     <!-- PRODUCT CATEGORIES: each <div class="cat"> holds a <ul class="cards">, one <li class="card"> per product.
          To add one, copy a card into the right category, change the name and the count in its heading.
+         Card photos are images/extract-<name>.jpg and images/powder-<name>.jpg, 720x480 (3:2).
          data-sp on the Details button must match a key in species.js (that opens the popup).
          Cards show only the name (grades, ratios and source are quoted on request). Also add a matching checkbox under "Interested in". -->
     <nav class="cat-nav" aria-label="Product categories"><a href="#extracts">Extracts</a><a href="#powders">Mushroom powders</a></nav>
@@ -66,46 +67,57 @@
       <h3 class="cat-title">Extracts <span>11</span></h3>
       <ul class="cards">
       <li class="card">
+        <img src="images/extract-lions-mane.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Lion's Mane</h3>
         <button type="button" data-sp="lions-mane">Details</button>
       </li>
       <li class="card">
+        <img src="images/extract-reishi.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Reishi</h3>
         <button type="button" data-sp="reishi">Details</button>
       </li>
       <li class="card">
+        <img src="images/extract-cordyceps-militaris.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Cordyceps Militaris</h3>
         <button type="button" data-sp="cordyceps">Details</button>
       </li>
       <li class="card">
+        <img src="images/extract-cordyceps-cs-4.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Cordyceps CS&#8209;4</h3>
         <button type="button" data-sp="cordyceps">Details</button>
       </li>
       <li class="card">
+        <img src="images/extract-chaga.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Chaga</h3>
         <button type="button" data-sp="chaga">Details</button>
       </li>
       <li class="card">
+        <img src="images/extract-turkey-tail.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Turkey Tail</h3>
         <button type="button" data-sp="turkey-tail">Details</button>
       </li>
       <li class="card">
+        <img src="images/extract-shiitake.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Shiitake</h3>
         <button type="button" data-sp="shiitake">Details</button>
       </li>
       <li class="card">
+        <img src="images/extract-maitake.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Maitake</h3>
         <button type="button" data-sp="maitake">Details</button>
       </li>
       <li class="card">
+        <img src="images/extract-agaricus.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Agaricus (ABM)</h3>
         <button type="button" data-sp="agaricus">Details</button>
       </li>
       <li class="card">
+        <img src="images/extract-oyster.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Oyster</h3>
         <button type="button" data-sp="oyster">Details</button>
       </li>
       <li class="card">
+        <img src="images/extract-tremella.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Tremella</h3>
         <button type="button" data-sp="tremella">Details</button>
       </li>
@@ -115,24 +127,28 @@
       <h3 class="cat-title">Mushroom powders <span>4</span></h3>
       <ul class="cards">
       <li class="card">
+        <img src="images/powder-lions-mane.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Lion's Mane</h3>
         <button type="button" data-sp="lions-mane">Details</button>
       </li>
       <li class="card">
+        <img src="images/powder-reishi.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Reishi</h3>
         <button type="button" data-sp="reishi">Details</button>
       </li>
       <li class="card">
+        <img src="images/powder-cordyceps-militaris.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Cordyceps Militaris</h3>
         <button type="button" data-sp="cordyceps">Details</button>
       </li>
       <li class="card">
+        <img src="images/powder-chaga.jpg" alt="" width="720" height="480" loading="lazy">
         <h3>Chaga</h3>
         <button type="button" data-sp="chaga">Details</button>
       </li>
       </ul>
     </div>
-    <p class="cards-note">Click Details for key compounds and suggested use cases. Certificates of analysis available on request.</p>
+    <p class="cards-note">Click Details for key compounds and suggested use cases. Certificates of analysis available on request. Photos are illustrative.</p>
   </div>
 </section>
 
